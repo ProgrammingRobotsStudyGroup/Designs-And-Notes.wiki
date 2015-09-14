@@ -1,5 +1,5 @@
-Welcome to the prsg-misc wiki!
-## Welcome to the prsg-misc wiki!
+# Welcome to the  (Programming Robots Study Group) wiki!
+
 
 This part of Programming Robots Study Group at [Robot Garden](http://www.robotgarden.org/wiki/robotics/)
 
