@@ -4,6 +4,8 @@ Welcome to the prsg-misc wiki!
 
  This group is for aspiring roboticists.
 
+* Work on REV 2 specification. 
+
 
 
 
