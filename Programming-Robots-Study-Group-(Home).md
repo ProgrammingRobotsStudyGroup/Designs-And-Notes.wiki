@@ -10,6 +10,7 @@ This study group is ROS centric. Class material will be based upon Ubuntu 14.04,
 We’re targeting a simple, inexpensive platform titled ROS ROV Rev 1. This name is filled with acronyms. Expanding the acronyms leaves you with quite a mouthful: Robot Operating System Remote Operated Vehicle Revision 1.
 
 Our 1st platform was fair but we stated running into problem. 
+{need to expand ??}
 
 
 So we are Rebooting or ROS ROV REV 2 (really need a better name for our robot)
