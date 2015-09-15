@@ -2,6 +2,7 @@
 ***
 
 ###  Programming Robots Study Group
+[Programming Robots Study Group Forums](http://prsg.freeforums.org/index.php)
 
 
 This meetup occurs during Robot Garden's weekly open access. 
