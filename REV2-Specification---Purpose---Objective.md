@@ -6,6 +6,8 @@ We are looking to use ROS.
 
 End goal to come up low-cost, personal robot kit with open-source software. 
 
+The robot is a R&D platform
+
 ## Objective 
 * Autonomous robot that follows a line on the ground
 * Obstacle Avoidance in the Real World
@@ -42,3 +44,6 @@ Everyone knows how sonar works. A sound gets emitted, then you 'see' your surrou
 
 ####The Brain  
 We should cover this we could do the follows a line on the ground, obstacle avoidance, and dead reckoning with just a micro controllers. Remember KISS (Keep It Simple, Stupid!) here we are Stupid (not really). We are using low cost, credit-card sized computer you may have heard of it Raspberry PI. We are using Raspberry Pi 2 Model B is the second generation Raspberry Pi. It replaced the original Raspberry Pi 1 Model B+ in February 2015. Because it has an ARMv7 processor, it can run the full range of ARM GNU/Linux distributions, including Snappy Ubuntu Core, as well as Microsoft Windows 10. Ubuntu fit with our ROS wants.
+
+####Chassis 
+The Chassis laser cut or 3D printed. We are look at both option. 
