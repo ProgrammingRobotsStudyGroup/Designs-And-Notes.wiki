@@ -1,5 +1,5 @@
 ## BASE HARDWARE(MIN)
-* Raspberry Pi 2
+* [Raspberry Pi 2](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/wiki/Raspberry-Pi-2-Model-B)
 * Wifi Adapter
 * BLE 4.0 Adapter
 * A-Star 32U4 Robot Controller LV with Raspberry Pi Bridge
