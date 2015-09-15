@@ -30,3 +30,6 @@ Enhanced Quad Core Processor and 1GB RAM now provides you with the opportunity t
 * You can now provide up to 1.2 AMP to the USB port – enabling you to connect more power hungry USB devices directly to the Raspberry PI. (This feature requires a 2Amp micro USB Power Supply)
 * 10/100 Ethernet Port to quickly connect the Raspberry Pi to the Internet
 * Combined 4-pole jack for connecting your stereo audio out and composite video out
+
+
+[Learn More](http://www.element14.com/community/docs/DOC-73827/l/the-new-raspberry-pi-2-model-b-1gb-technical-specifications?ICID=rpi2-topban-links)
