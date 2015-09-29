@@ -42,3 +42,17 @@ DC Gear Motor Features
 * Operating temperature range: 32 to 185 °F (0 to 85 °C)
 * Dimensions: 4.32 inches (11 cm) length × 1.45 inches (3.68 cm) diameter
 
+
+#### [47:1 Metal Gearmotor 25Dx52L mm LP 6V with 48 CPR Encoder](https://www.pololu.com/product/2285)
+
+* Size:	25D x 64L mm
+* Weight:	101 g
+* Shaft diameter:	4 mm
+* General specifications
+* Gear ratio:	46.85:1
+* Free-run speed @ 6V:	130 rpm
+* Free-run current @ 6V:	150 mA1
+* Stall current @ 6V:	2400 mA
+* Stall torque @ 6V:	50 oz·in
+* Lead length:	8 in2
+* Motor type:	2.4A stall @ 6V (LP 6V)
