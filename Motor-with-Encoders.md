@@ -1,4 +1,4 @@
-![Motor Models](http://imagizer.imageshack.us/v2/689x558q90/661/gLhKRZ.png)
+![Motor Models](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/blob/master/motors%20size.jpg)
 * Right is the [Me Encoder Motor - 25 6V/185RPM](http://www.makeblock.cc/dc-encoder-motor-25-6v-185rpm) from Makeblock
 * Middle is [Gear Motor 6V-15V DC, w/ Built-in Quadrature Encoders (3.3V-5V)](http://microcontrollershop.com/product_info.php?products_id=6714&gclid=Cj0KEQjwvJqvBRCL77m2-uKczsIBEiQAkx8VjGSLLdvCa2WO-VbhqRQjH6aIDon6DClE6nbFbxEREYUaAhxR8P8HAQ) from Mcpros 
 * Left is [IG22 Motor / Gearbox](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,403,625&Prod=MT-MOTOR) from Digilent
