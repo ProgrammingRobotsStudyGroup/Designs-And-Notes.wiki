@@ -4,7 +4,7 @@
 * Left is [IG22 Motor / Gearbox](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,403,625&Prod=MT-MOTOR) from Digilent
 
 
-### Me Encoder Motorr-25 6V/185RPM
+### Me Encoder Motor-25 6V/185RPM
 #### Specification:
 Test condition
 * Rated voltage： 6.0 V(DC)；
