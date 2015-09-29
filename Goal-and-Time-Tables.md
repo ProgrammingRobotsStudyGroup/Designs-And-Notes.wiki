@@ -1,8 +1,8 @@
-Goals and Time Table
+
 
 New Name??? ROS ROV REV 2 proposals (this one really not great)
 
-| Start Date |  End Date | Task |
+| **Start Date** |  **End Date** | **Task** |
 |------------|------------|------|
 | Sept 1,2015| Nov 1,2015| Define ROS ROV REV 2 |
 |Oct 1,2015 | Nov 1, 2015 | Evaluate motors and design trades |
