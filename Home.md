@@ -19,7 +19,7 @@ So we are Rebooting or ROS ROV REV 2 (really need a better name for our robot)
 ### Current work
 * [REV 2 Specification](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/wiki/REV2-Specification---Purpose---Objective). 
 * [Parts List](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/wiki/Components-List)
-*[Goal and Time](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/wiki/Goal-and-Time-Tables)
+* [Goal and Time](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/wiki/Goal-and-Time-Tables)
 
 
 
