@@ -3,6 +3,7 @@
 * Middle is [Gear Motor 6V-15V DC, w/ Built-in Quadrature Encoders (3.3V-5V)](http://microcontrollershop.com/product_info.php?products_id=6714&gclid=Cj0KEQjwvJqvBRCL77m2-uKczsIBEiQAkx8VjGSLLdvCa2WO-VbhqRQjH6aIDon6DClE6nbFbxEREYUaAhxR8P8HAQ) from Mcpros 
 * Left is [IG22 Motor / Gearbox](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,403,625&Prod=MT-MOTOR) from Digilent
 
+* Forth Motor That we are looking at is from [Pololu 47:1 Metal Gearmotor 25Dx52L mm LP 6V with 48 CPR Encoder](https://www.pololu.com/product/2285) look the as the right one.
 
 ### Me Encoder Motor-25 6V/185RPM
 #### Specification:
