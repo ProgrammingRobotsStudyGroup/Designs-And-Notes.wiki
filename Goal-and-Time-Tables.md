@@ -7,7 +7,7 @@ New Name??? ROS ROV REV 2 proposals (this one really not great)
 | Sept 1,2015| Nov 1,2015| Define ROS ROV REV 2 |
 |Oct 1,2015 | Nov 1, 2015 | Evaluate motors and design trades |
 | Goal | Nov 1, 2015 | Basic design
-| Goal | Dec 1, 2015 | Part list finalized
+| Goal | Nov 22, 2015 | Part list finalized
 | | |(should be in phase purchases) 
 | | |Order Part need and Fab robot parts|
 |Goal | Feb 1, 2016 | Built robot (Basic function working)( Control of motor and reading of encoders) |
