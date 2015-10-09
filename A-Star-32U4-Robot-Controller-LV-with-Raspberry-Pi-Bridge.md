@@ -6,4 +6,6 @@ This programmable module combines with a Raspberry Pi to serve as the control ce
 Pololu for A Star 32U4 Robot Controller LV with Raspberry Pi Bridge [Resources](https://www.pololu.com/product/3117/resources)
 
 Check data sheet in Repo too.
+#### Power
+Voltage regulator system on A Star 32U4 Robot Controller LV with Raspberry Pi Bridge is based on TPS6306x 93% Efficient, Buck-Boost Converter with a input range of 2.7 V and 11 V. It will supply power to Raspberry Pi.  
 
