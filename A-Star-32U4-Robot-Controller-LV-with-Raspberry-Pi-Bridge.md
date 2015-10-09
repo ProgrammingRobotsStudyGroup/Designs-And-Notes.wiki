@@ -3,3 +3,7 @@ This programmable module combines with a Raspberry Pi to serve as the control ce
 
 [ATmega32U4 documentation](http://www.atmel.com/devices/atmega32u4.aspx)
 
+Pololu for A Star 32U4 Robot Controller LV with Raspberry Pi Bridge [Resources](https://www.pololu.com/product/3117/resources)
+
+Check data sheet in Repo too.
+
