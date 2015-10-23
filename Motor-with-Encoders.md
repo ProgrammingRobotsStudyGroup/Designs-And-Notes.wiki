@@ -56,3 +56,5 @@ DC Gear Motor Features
 * Stall torque @ 6V:	50 oz·in
 * Lead length:	8 in2
 * Motor type:	2.4A stall @ 6V (LP 6V)
+
+![motor plot pololu](https://github.com/ProgrammingRobotsStudyGroup/prsg-misc/blob/master/Worksheets/pololu%20motor%20plot.png)
