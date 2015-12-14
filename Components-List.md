@@ -4,9 +4,9 @@
 * BLE 4.0 Adapter
 * A-Star 32U4 Robot Controller LV with Raspberry Pi Bridge
 * Motors with built in wheel encoders
-* Pololu Wheel 60×8mm Pair - Blue
+* Pololu Wheel 70×8mm Pair - Blue
 * Pololu Universal Aluminum Mounting Hub for 4mm Shaft, #4-40 Holes (2-Pack)
-* Pololu Ball Caster with TBD″ Plastic Ball
+* Pololu Ball Caster with 1/2″ Plastic Ball
 * Chassis (laser cut or 3D printed)
 * Battery
 
