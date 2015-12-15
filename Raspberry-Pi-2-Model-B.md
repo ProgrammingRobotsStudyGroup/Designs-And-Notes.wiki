@@ -1,7 +1,7 @@
 Welcome to the Raspberry Pi™ 2, the single board computer that thinks it’s a home PC.
 The Raspberry Pi 2 Model B is the second generation Raspberry Pi. It replaced the original Raspberry Pi 1 Model B+ in February 2015. 
 
-Enhanced Quad Core Processor and 1GB RAM now provides you with the opportunity to:
+Enhanced Quad Core Processor and 1GB RAM now.
 
 
 
